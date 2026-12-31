@@ -16,8 +16,11 @@
           pkgs = import nixpkgs { inherit system; };
           llvm18 = nixpkgs-llvm18.legacyPackages.${system}.llvmPackages_18;
         in
-        pkgs.mkShell {
+        # Rust and Bun are installed outside Nix.
+        pkgs.mkShellNoCC {
           packages = [
+            pkgs.just
+
             # WebAssembly
             pkgs.wasm-pack
             pkgs.wasm-bindgen-cli
