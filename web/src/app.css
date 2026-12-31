@@ -1,0 +1,249 @@
+@import '@fontsource/geist-mono/400.css';
+@import '@fontsource/geist-mono/500.css';
+@import '@fontsource/geist-mono/600.css';
+@import '@fontsource/hanken-grotesk/400.css';
+@import '@fontsource/hanken-grotesk/500.css';
+@import '@fontsource/hanken-grotesk/600.css';
+
+:root {
+    --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --font-ui: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+    --t-xs: 0.6875rem;
+    --t-sm: 0.75rem;
+    --t-md: 0.8125rem;
+    --t-lg: 0.9375rem;
+    --t-code: 0.84375rem;
+    --code-leading: 1.6;
+    --row: 22px;
+
+    --s-1: 2px;
+    --s-2: 4px;
+    --s-3: 8px;
+    --s-4: 12px;
+    --s-5: 16px;
+    --s-6: 24px;
+
+    --radius: 4px;
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur: 160ms;
+
+    color-scheme: light;
+    --paper: oklch(0.986 0.003 165);
+    --paper-2: oklch(0.966 0.006 165);
+    --paper-raised: oklch(0.995 0.002 165);
+    --band: oklch(0.962 0.016 158);
+    --band-strong: oklch(0.93 0.026 158);
+    --rule: oklch(0.885 0.01 165);
+    --rule-strong: oklch(0.79 0.012 165);
+    --ink: oklch(0.23 0.012 165);
+    --ink-2: oklch(0.42 0.014 165);
+    --ink-3: oklch(0.53 0.012 165);
+    --accent: oklch(0.5 0.2 322);
+    --accent-ink: oklch(0.46 0.2 322);
+    --on-accent: oklch(0.99 0.01 322);
+    --accent-wash: oklch(0.5 0.2 322 / 0.15);
+    --link-wash: oklch(0.5 0.2 322 / 0.07);
+    --selection: oklch(0.5 0.2 322 / 0.18);
+    --error: oklch(0.54 0.2 27);
+    --error-wash: oklch(0.54 0.2 27 / 0.1);
+    --warn: oklch(0.6 0.13 70);
+    --warn-ink: oklch(0.5 0.12 65);
+    --warn-wash: oklch(0.75 0.14 80 / 0.22);
+    --note: oklch(0.52 0.09 240);
+    --shadow-pop: 0 6px 20px -6px oklch(0.2 0.02 165 / 0.22), 0 1px 3px oklch(0.2 0.02 165 / 0.12);
+
+    --syn-comment: oklch(0.55 0.02 165);
+    --syn-mnemonic: oklch(0.25 0.012 165);
+    --syn-directive: oklch(0.45 0.11 250);
+    --syn-label: oklch(0.25 0.012 165);
+    --syn-register: oklch(0.42 0.1 160);
+    --syn-symbol: oklch(0.4 0.02 165);
+    --syn-number: oklch(0.47 0.12 40);
+    --syn-string: oklch(0.45 0.1 135);
+    --syn-modifier: oklch(0.45 0.11 250);
+    --syn-punct: oklch(0.55 0.01 165);
+    --syn-invalid: oklch(0.54 0.2 27);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+        color-scheme: dark;
+        --paper: oklch(0.185 0.006 165);
+        --paper-2: oklch(0.215 0.007 165);
+        --paper-raised: oklch(0.245 0.008 165);
+        --band: oklch(0.228 0.018 158);
+        --band-strong: oklch(0.275 0.024 158);
+        --rule: oklch(0.3 0.009 165);
+        --rule-strong: oklch(0.4 0.01 165);
+        --ink: oklch(0.93 0.008 165);
+        --ink-2: oklch(0.77 0.01 165);
+        --ink-3: oklch(0.64 0.01 165);
+        --accent: oklch(0.72 0.17 322);
+        --accent-ink: oklch(0.8 0.13 322);
+        --on-accent: oklch(0.17 0.02 322);
+        --accent-wash: oklch(0.72 0.17 322 / 0.22);
+        --link-wash: oklch(0.72 0.17 322 / 0.1);
+        --selection: oklch(0.72 0.17 322 / 0.26);
+        --error: oklch(0.7 0.17 25);
+        --error-wash: oklch(0.7 0.17 25 / 0.13);
+        --warn: oklch(0.8 0.13 80);
+        --warn-ink: oklch(0.82 0.12 80);
+        --warn-wash: oklch(0.8 0.13 80 / 0.16);
+        --note: oklch(0.74 0.09 240);
+        --shadow-pop: 0 8px 24px -8px oklch(0 0 0 / 0.6), 0 1px 3px oklch(0 0 0 / 0.4);
+
+        --syn-comment: oklch(0.6 0.02 165);
+        --syn-mnemonic: oklch(0.94 0.008 165);
+        --syn-directive: oklch(0.76 0.09 250);
+        --syn-label: oklch(0.94 0.008 165);
+        --syn-register: oklch(0.8 0.09 160);
+        --syn-symbol: oklch(0.8 0.02 165);
+        --syn-number: oklch(0.8 0.1 55);
+        --syn-string: oklch(0.8 0.09 135);
+        --syn-modifier: oklch(0.76 0.09 250);
+        --syn-punct: oklch(0.62 0.01 165);
+        --syn-invalid: oklch(0.7 0.17 25);
+    }
+}
+
+:root[data-theme='dark'] {
+    color-scheme: dark;
+    --paper: oklch(0.185 0.006 165);
+    --paper-2: oklch(0.215 0.007 165);
+    --paper-raised: oklch(0.245 0.008 165);
+    --band: oklch(0.228 0.018 158);
+    --band-strong: oklch(0.275 0.024 158);
+    --rule: oklch(0.3 0.009 165);
+    --rule-strong: oklch(0.4 0.01 165);
+    --ink: oklch(0.93 0.008 165);
+    --ink-2: oklch(0.77 0.01 165);
+    --ink-3: oklch(0.64 0.01 165);
+    --accent: oklch(0.72 0.17 322);
+    --accent-ink: oklch(0.8 0.13 322);
+    --on-accent: oklch(0.17 0.02 322);
+    --accent-wash: oklch(0.72 0.17 322 / 0.22);
+    --link-wash: oklch(0.72 0.17 322 / 0.1);
+    --selection: oklch(0.72 0.17 322 / 0.26);
+    --error: oklch(0.7 0.17 25);
+    --error-wash: oklch(0.7 0.17 25 / 0.13);
+    --warn: oklch(0.8 0.13 80);
+    --warn-ink: oklch(0.82 0.12 80);
+    --warn-wash: oklch(0.8 0.13 80 / 0.16);
+    --note: oklch(0.74 0.09 240);
+    --shadow-pop: 0 8px 24px -8px oklch(0 0 0 / 0.6), 0 1px 3px oklch(0 0 0 / 0.4);
+
+    --syn-comment: oklch(0.6 0.02 165);
+    --syn-mnemonic: oklch(0.94 0.008 165);
+    --syn-directive: oklch(0.76 0.09 250);
+    --syn-label: oklch(0.94 0.008 165);
+    --syn-register: oklch(0.8 0.09 160);
+    --syn-symbol: oklch(0.8 0.02 165);
+    --syn-number: oklch(0.8 0.1 55);
+    --syn-string: oklch(0.8 0.09 135);
+    --syn-modifier: oklch(0.76 0.09 250);
+    --syn-punct: oklch(0.62 0.01 165);
+    --syn-invalid: oklch(0.7 0.17 25);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    height: 100%;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-ui);
+    font-size: var(--t-md);
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+#app {
+    height: 100%;
+}
+
+::selection {
+    background: var(--selection);
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-button {
+    display: none;
+}
+
+::-webkit-scrollbar-track,
+::-webkit-scrollbar-corner {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: var(--radius);
+    background: var(--rule-strong) content-box;
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+    background-color: var(--ink-3);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: var(--rule-strong) transparent;
+    }
+}
+
+button,
+input,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+.mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'zero' 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.greenbar > :nth-child(6n + 4),
+.greenbar > :nth-child(6n + 5),
+.greenbar > :nth-child(6n + 6) {
+    background: var(--band);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0ms !important;
+        animation-duration: 0ms !important;
+        scroll-behavior: auto !important;
+    }
+}

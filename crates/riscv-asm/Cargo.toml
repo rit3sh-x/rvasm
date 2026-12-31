@@ -1,0 +1,20 @@
+[package]
+name = "riscv-asm"
+description = "RISC-V assembly parser, assembler, and machine code encoder."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+riscv-isa = { path = "../riscv-isa" }
+thiserror = "2"
+
+[dev-dependencies]
+proptest = "1"
+riscv-testkit = { path = "../riscv-testkit" }
+tempfile = "3"

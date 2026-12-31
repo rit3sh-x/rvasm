@@ -1,0 +1,18 @@
+[package]
+name = "riscv-isa"
+description = "RISC-V ISA definitions, instruction metadata, and encoding utilities."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+thiserror = "2"
+
+[dev-dependencies]
+proptest = "1"
+riscv-testkit = { path = "../riscv-testkit" }

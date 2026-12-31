@@ -1,0 +1,16 @@
+# target: rv64ia
+# RV64A doubleword atomics with ordering suffixes.
+    lr.d       a0, (a1)
+    lr.d.aqrl  a0, (a1)
+    sc.d       a0, a2, (a1)
+    sc.d.aq    a0, a2, (a1)
+    amoswap.d  a0, a2, (a1)
+    amoadd.d.aq a0, a2, (a1)
+    amoxor.d.rl a0, a2, (a1)
+    amoand.d   a0, a2, (a1)
+    amoor.d    a0, a2, (a1)
+    amomin.d   a0, a2, (a1)
+    amomax.d   a0, a2, (a1)
+    amominu.d  a0, a2, (a1)
+    amomaxu.d.aqrl a0, a2, (a1)
+    lr.w       a0, (a1)

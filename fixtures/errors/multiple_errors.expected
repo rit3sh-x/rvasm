@@ -1,0 +1,4 @@
+3:5 error unknown-mnemonic
+4:17 error unknown-register
+6:18 error immediate-out-of-range
+7:5 error extension-not-enabled

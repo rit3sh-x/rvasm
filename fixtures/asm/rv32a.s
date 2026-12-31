@@ -1,0 +1,18 @@
+# target: rv32ia
+# Every RV32A instruction, each ordering suffix (none, .aq, .rl, .aqrl), and the (rs1) / 0(rs1) address forms.
+    lr.w      a0, (a1)
+    lr.w.aq   a0, (a1)
+    lr.w.aqrl a0, 0(a1)
+    sc.w      a0, a2, (a1)
+    sc.w.rl   a0, a2, (a1)
+    sc.w.aqrl a0, a2, (a1)
+    amoswap.w      a0, a2, (a1)
+    amoswap.w.aq   a0, a2, (a1)
+    amoadd.w.rl    a0, a2, (a1)
+    amoxor.w.aqrl  a0, a2, (a1)
+    amoand.w  a0, a2, (a1)
+    amoor.w   a0, a2, (a1)
+    amomin.w  a0, a2, (a1)
+    amomax.w  a0, a2, (a1)
+    amominu.w a0, a2, (a1)
+    amomaxu.w t0, t1, (t2)

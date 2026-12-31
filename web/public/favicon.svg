@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <style>
+        .ink { fill: #1d2522; }
+        .acc { fill: #a1279a; }
+        @media (prefers-color-scheme: dark) {
+            .ink { fill: #e7ece9; }
+            .acc { fill: #e37fd8; }
+        }
+    </style>
+    <rect class="ink" x="2" y="4" width="11" height="4" rx="1" />
+    <rect
+        class="ink"
+        x="6.5"
+        y="10"
+        width="11"
+        height="4"
+        rx="1"
+        opacity="0.62"
+    />
+    <rect class="acc" x="11" y="16" width="11" height="4" rx="1" />
+</svg>

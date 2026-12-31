@@ -1,0 +1,29 @@
+[package]
+name = "riscv-wasm"
+description = "WebAssembly bindings for the RISC-V assembler and pipeline simulator."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[lints]
+workspace = true
+
+[dependencies]
+riscv-asm = { path = "../riscv-asm" }
+riscv-isa = { path = "../riscv-isa" }
+riscv-sim = { path = "../riscv-sim" }
+serde = { version = "1.0.230", features = ["derive"] }
+serde-wasm-bindgen = "0.6.5"
+serde_bytes = "0.11"
+tsify = { version = "0.5.8", default-features = false, features = ["js"] }
+wasm-bindgen = "0.2.130"
+
+[dev-dependencies]
+js-sys = "0.3.107"
+wasm-bindgen-test = "0.3.80"
+

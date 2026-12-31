@@ -1,0 +1,20 @@
+# target: rv32i
+# li on RV32: 12-bit, lui-only, lui+addi with and without carry into the upper part, negatives, and the extremes.
+    li a0, 0
+    li a0, 1
+    li a0, -1
+    li a0, 2047
+    li a0, -2048
+    li a0, 2048
+    li a0, -2049
+    li a0, 4096
+    li a0, 0x12345678
+    li a0, 0x12345800
+    li a0, 0x7ffff800
+    li a0, 0x7fffffff
+    li a0, 0x80000000
+    li a0, -0x80000000
+    li a0, 0xffffffff
+    li a0, 0xfffff800
+    li a0, 0xdeadbeef
+    li t6, 123456789
